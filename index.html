@@ -1,7 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Horizon Business School</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f0f4f8;
+    color: #173052;
+}
+
+header {
+    background: #102e59;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+nav {
+    background: #174780;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 12px;
+    text-decoration: none;
+}
+
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: #dce9fa;
+}
+
+.courses {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 30px;
+}
+
+.course {
+    background: white;
+    padding: 25px;
+    width: 220px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px #00000015;
+}
+
+section {
+    padding: 25px;
+    text-align: center;
+}
+
+footer {
+    background: #102e59;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+df-messenger {
+    --df-messenger-button-titlebar-color: #102e59;
+    --df-messenger-bot-message: #e8f0fe;
+    --df-messenger-user-message: #dbeafe;
+    --df-messenger-font-color: #000000;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Horizon Business School</h1>
+    <p>Empowering Tomorrow's Business Leaders</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#courses">Courses</a>
+    <a href="#admissions">Admissions</a>
+    <a href="#placements">Placements</a>
+</nav>
+
+<div class="hero" id="home">
+    <h1>Discover Your Future in Business</h1>
+    <p>Develop your management, leadership and digital skills.</p>
+    <p>Ask our chatbot about courses, fees and admissions.</p>
+</div>
+
+<section id="courses">
+    <h2>Our Programmes</h2>
+    <div class="courses">
+
+        <div class="course">
+            <h3>BBA Marketing</h3>
+            <p>Learn branding, sales and consumer behaviour.</p>
+        </div>
+
+        <div class="course">
+            <h3>BBA Finance</h3>
+            <p>Explore financial markets and investment management.</p>
+        </div>
+
+        <div class="course">
+            <h3>Business Analytics</h3>
+            <p>Develop data-driven decision-making skills.</p>
+        </div>
+
+        <div class="course">
+            <h3>International Business</h3>
+            <p>Understand global markets and business strategy.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="admissions">
+    <h2>Admissions</h2>
+    <p>Use our digital admission assistant to learn about eligibility and fees.</p>
+</section>
+
+<section id="placements">
+    <h2>Career and Placement Support</h2>
+    <p>Explore internships, career guidance and placement opportunities.</p>
+</section>
+
+<footer>
+    Horizon Business School | Educational Demonstration
+    <p>All college information is fictional and for learning purposes.</p>
+</footer>
+
+<!-- Original Dialogflow Chatbot Integration -->
+
 <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+
 <df-messenger
-  intent="WELCOME"
-  chat-title="FIRSTAGENT"
-  agent-id="5d2747da-577f-40a1-8204-a180668683d3"
-  language-code="en"
-></df-messenger>
+    intent="WELCOME"
+    chat-title="Admission Assistant"
+    agent-id="5d2747da-577f-40a1-8204-a180668683d3"
+    language-code="en">
+</df-messenger>
+
+</body>
+</html>
